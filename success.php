@@ -7,7 +7,7 @@
     body {
       margin: 0;
       padding: 0;
-      background-color: #e0f7fa; /* ღია ცისფერი ფონი */
+      background-color: #e0f7fa; 
       height: 100vh;
       display: flex;
       justify-content: center;

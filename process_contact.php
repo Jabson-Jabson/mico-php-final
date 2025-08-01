@@ -16,9 +16,9 @@ foreach ($fields as $field) {
 }
 
 if (!$valid) {
-  $_SESSION['contact_error'] = 'ყველა ველის შევსება სავალდებულოა';
+  $_SESSION['contact_error'] = 'All fields are required';
 } else {
-  $_SESSION['contact_success'] = 'თქვენი წერილი წარმატებით გაიგზავნა';
+  $_SESSION['contact_success'] = 'Your message has been sent successfully';
 }
 
 // დაბრუნება იმავე გვერდზე

@@ -1,6 +1,6 @@
 <?php
 
-
+// renderHeader
 
 
 function renderHeader($contact, $menu, $authLinks) {
@@ -13,7 +13,7 @@ function renderHeader($contact, $menu, $authLinks) {
                         <?php foreach ($contact as $item): ?>
                             <a href="<?= htmlspecialchars($item['link']) ?>" 
                                <?php 
-                                 // ტელეფონსა და მეილზე target არ უნდა, ლოკაციაზე შეიძლება _blank
+                                 
                                  if ($item['type'] === 'location') echo 'target="_blank"'; 
                                ?>>
                                 <i class="fa <?= htmlspecialchars($item['icon']) ?>" aria-hidden="true"></i>
@@ -71,9 +71,14 @@ function renderHeader($contact, $menu, $authLinks) {
         </header>
     </div>
     <?php
-}
+};
 
 
+
+
+
+
+// renderSliderSection
 
 
 
@@ -136,6 +141,7 @@ function renderSliderSection($slides) {
 
 
 
+// renderAppointmentForm
 
 
 function renderAppointmentForm($doctorNames, $departments, $error = '', $success = '') {
@@ -208,6 +214,8 @@ function renderAppointmentForm($doctorNames, $departments, $error = '', $success
 
 
 
+// renderContactForm
+
 
 function renderContactForm($error = '', $success = '') {
   ?>
@@ -258,7 +266,7 @@ function renderContactForm($error = '', $success = '') {
 
 
 
-
+// renderAboutSection
 
 
 function renderAboutSection($aboutData) {
@@ -296,6 +304,7 @@ function renderAboutSection($aboutData) {
 
 
 
+// renderTreatmentSection
 
 
 function renderTreatmentSection($treatments) {
@@ -336,6 +345,7 @@ function renderTreatmentSection($treatments) {
 
 
 
+// renderDoctorsSection
 
 
 function renderDoctorsSection($doctors) {
@@ -394,6 +404,8 @@ function renderDoctorsSection($doctors) {
 
 
 
+// renderTestimonialSection
+
 
 function renderTestimonialSection($testimonials) {
   ?>
@@ -442,6 +454,8 @@ function renderTestimonialSection($testimonials) {
 
 
 
+
+// renderInfoSection
 
 
 function renderInfoSection($contact, $socials, $usefulLinks, $latestPosts, $newsPosts) {
@@ -540,6 +554,8 @@ function renderInfoSection($contact, $socials, $usefulLinks, $latestPosts, $news
 
 
 
+
+// renderFooter
 
 
 function renderFooter($footerData) {

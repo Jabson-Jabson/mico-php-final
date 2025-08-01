@@ -47,7 +47,7 @@ $header_auth_links = [
 
 
 
-
+// slides section
 
 
 $slides = [
@@ -80,6 +80,7 @@ $slides = [
 
 
 
+// doctors section
 
 
 $doctorNames = ['Hennry', 'Jenni', 'Morco', 'G.House'];
@@ -87,6 +88,9 @@ $departments = ['Cardiology', 'Neurology', 'Orthopedics', 'Pediatrics'];
 
 
 
+
+
+// about section
 
 
 $aboutData = [
@@ -101,7 +105,7 @@ $aboutData = [
 
 
 
-
+// treatment section
 
 
 
@@ -135,6 +139,7 @@ $treatments = [
 
 
 
+// doctorsteam section
 
 
 $doctors = [
@@ -187,6 +192,8 @@ $doctors = [
 
 
 
+// testimonial section
+
 
 $testimonials = [
   [
@@ -210,7 +217,7 @@ $testimonials = [
 
 
 
-// info section data
+// info footer section data
 
 $info_contact = [
     [
@@ -240,10 +247,10 @@ $info_contact = [
 ];
 
 $social_links = [
-    ['icon' => 'fa-facebook', 'link' => 'https://www.facebook.com/yourpage'],
-    ['icon' => 'fa-twitter', 'link' => 'https://twitter.com/yourprofile'],
-    ['icon' => 'fa-linkedin', 'link' => 'https://linkedin.com/in/yourprofile'],
-    ['icon' => 'fa-instagram', 'link' => 'https://instagram.com/yourprofile'],
+    ['icon' => 'fa-facebook', 'link' => 'https://www.facebook.com'],
+    ['icon' => 'fa-twitter', 'link' => 'https://twitter.com'],
+    ['icon' => 'fa-linkedin', 'link' => 'https://linkedin.com'],
+    ['icon' => 'fa-instagram', 'link' => 'https://instagram.com'],
 ];
 
 $info_useful_links = [
@@ -267,12 +274,12 @@ $info_news_posts = [
 
 
 
-
+// footer
 
 
 $footerData = [
   'text' => 'All Rights Reserved By',
-  'year' => date('Y'), // ეს საჭირო არ არის, HTML-ითაც გამოგვაქვს
+  'year' => date('Y'), 
   'link_text' => 'Free Html Templates',
   'link_url' => 'https://html.design/'
 ];

@@ -12,7 +12,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 <head>
   <meta charset="UTF-8">
   <title>Form Submitted</title>
-  <link rel="stylesheet" href="css/bootstrap.css"> <!-- თუ გაქვს -->
+  <link rel="stylesheet" href="css/bootstrap.css"> 
 </head>
 <body>
   <div style="text-align:center; margin-top: 100px;">
